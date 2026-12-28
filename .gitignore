@@ -7,3 +7,5 @@ venv
 
 scratch*
 .ipynb_checkpoints/
+.venv/
+/gear_tooth_coordinates.txt
